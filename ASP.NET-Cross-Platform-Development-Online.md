@@ -79,6 +79,10 @@ P9
 
 P8
  
+### 5. Where the Data are Stored
+
+Inside 'Site/App_Data'
+
 
 Components Detail:
 
