@@ -24,7 +24,7 @@
 
 ![](http://iboxdb.github.io/aspnet-cross-platform-db/images/UP3.png "Picture")
 
-##### 2 Write following code
+##### 2 Write following code Online
 ```
 using Nancy;
 using Nancy.ModelBinding;
@@ -46,7 +46,7 @@ public class MyModule : NancyModule
 ```
 ![](http://iboxdb.github.io/aspnet-cross-platform-db/images/UP4.png "Picture")
 
-##### 3 Open url  '*.koding.io/hw'
+##### 3 Open '*.koding.io/hw'
 
 ![](http://iboxdb.github.io/aspnet-cross-platform-db/images/UP5.png "Picture")
 
