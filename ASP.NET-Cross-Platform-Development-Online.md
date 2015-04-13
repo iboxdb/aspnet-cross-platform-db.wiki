@@ -15,14 +15,14 @@
  cd aspnet-cross-platform-db
  sudo xsp4 --port 80
 ```
-![](http://iboxdb.github.io/aspnet-cross-platform-db/images/UP1.png) 
+![](http://iboxdb.github.io/aspnet-cross-platform-db/images/UP1.png "Picture") 
 
-![](http://iboxdb.github.io/aspnet-cross-platform-db/images/UP2.png)
+![](http://iboxdb.github.io/aspnet-cross-platform-db/images/UP2.png "Picture")
 
 ### 3. Hello World
 ##### 1 Add new file 'MyModule.cs'
 
-![](http://iboxdb.github.io/aspnet-cross-platform-db/images/UP3.png)
+![](http://iboxdb.github.io/aspnet-cross-platform-db/images/UP3.png "Picture")
 
 ##### 2 Write following code
 ```
@@ -44,18 +44,18 @@ public class MyModule : NancyModule
      }
 }
 ```
-![](http://iboxdb.github.io/aspnet-cross-platform-db/images/UP4.png)
+![](http://iboxdb.github.io/aspnet-cross-platform-db/images/UP4.png "Picture")
 
 ##### 3 Open url  '*.koding.io/hw'
 
-![](http://iboxdb.github.io/aspnet-cross-platform-db/images/UP5.png)
+![](http://iboxdb.github.io/aspnet-cross-platform-db/images/UP5.png "Picture")
 
 ### 4. Using Database and Json
 ##### 1 Open 'App_Code/Bootstrapper.cs', add one line for creating a table
 ```
  config.EnsureTable("MyTable", new Dictionary<string, object> { { "ID", 0L } });
 ```
-![](http://iboxdb.github.io/aspnet-cross-platform-db/images/UP6.png)
+![](http://iboxdb.github.io/aspnet-cross-platform-db/images/UP6.png "Picture")
 
 ##### 2 Add following code to MyModule.cs
 ```
@@ -75,20 +75,20 @@ Get["/select"] = parameters =>
     return Response.AsJson( MyDB.DB.Select("from MyTable") );
 };
 ```
-![](http://iboxdb.github.io/aspnet-cross-platform-db/images/UP9.png)
+![](http://iboxdb.github.io/aspnet-cross-platform-db/images/UP9.png "Picture")
 
 ##### 3 Use '*.koding.io/insert' to insert record and use '*.koding.io/select' to check the total from DB
 
-![](http://iboxdb.github.io/aspnet-cross-platform-db/images/UP8.png)
+![](http://iboxdb.github.io/aspnet-cross-platform-db/images/UP8.png "Picture")
  
-### 5. Where the Data are Stored
+### 5. Where the data are stored
 
 ##### DB inside 'Site/App_Data'
 
-![](http://iboxdb.github.io/aspnet-cross-platform-db/images/UPA.png)
+![](http://iboxdb.github.io/aspnet-cross-platform-db/images/UPA.png "Picture")
 
 
-Components Detail:
+Components detail:
 
 [iBoxDB](http://www.iboxdb.com/)
 
