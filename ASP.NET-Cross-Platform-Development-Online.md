@@ -88,7 +88,12 @@ Get["/select"] = parameters =>
 ![](http://iboxdb.github.io/aspnet-cross-platform-db/images/UPA.png "Picture")
 
 
-Components detail:
+### 6. Push codes back to GIT repository
+
+ git commit...,  git push... 
+
+
+#####Components detail:
 
 [iBoxDB](http://www.iboxdb.com/)
 
